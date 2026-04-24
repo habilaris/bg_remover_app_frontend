@@ -74,4 +74,3 @@ I will divide everything in small tasks while creating this projecct and I will 
 - [ ] Configure production build
 - [ ] Deploy to hosting platform
 - [ ] Set up monitoring and error tracking
-
